@@ -37,7 +37,7 @@ Ensure you have the following installed:
 ## Usage
 1. Run the script:
    ```bash
-   python knn_iris_classifier.py
+   python lec13_base.py
    ```
 2. Enter the number of neighbors (`k`) when prompted.
 3. View the model's accuracy and balanced accuracy in the console.
@@ -47,14 +47,20 @@ Ensure you have the following installed:
 ### Console Interaction:
 ```
 Enter the number of neighbors (k) for KNN: 3
-Model Accuracy: 0.96
-Balanced Accuracy: 0.95
+Model Accuracy: 0.95
+Balanced Accuracy: 0.96
 Enter the sepal.length and petal.length for the iris in the format 'sepal_length,petal_length': 5.1,1.8
-Predicted Label: Virginica
+Predicted Label:  Setosa
 ```
 
+## Notes
+- Ensure that the input for predictions is numeric and follows the correct format (`value1,value2`).
+- Modify the dataset loading path in the script if necessary.
 
 ## License
 This project is licensed under the [MIT License](LICENSE).
 
 ---
+
+## Author
+Developed by [권민결](https://github.com/new1213kmg@gmail.com)
