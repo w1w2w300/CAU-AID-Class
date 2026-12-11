@@ -63,4 +63,4 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 ## Author
-Developed by [권민결](https://github.com/new1213kmg@gmail.com)
+Developed by [권민결](https://github.com/w1w2w300)
